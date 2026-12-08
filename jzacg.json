@@ -1,0 +1,37 @@
+{
+    "api": "9",
+    "type": "anime",
+    "name": "jzacg",
+    "version": "1.0",
+    "muliSources": true,
+    "useWebview": true,
+    "useNativePlayer": true,
+    "usePost": false,
+    "useLegacyParser": false,
+    "adBlocker": false,
+    "userAgent": "",
+    "baseURL": "https://www.jzacg.com/",
+    "searchURL": "",
+    "searchMode": "api",
+    "chapterMode": "xpath",
+    "searchApiConfig": {
+        "request": {
+            "method": "GET",
+            "url": "https://www.jzacg.com/index.php/ajax/suggest",
+            "query": {
+                "mid": "1",
+                "wd": "@keyword"
+            }
+        },
+        "listPath": "$.list[*]",
+        "namePath": "$.name",
+        "sourcePath": "$.id",
+        "sourceTemplate": "https://www.jzacg.com/media/@source/"
+    },
+    "searchList": "",
+    "searchName": "",
+    "searchResult": "",
+    "chapterRoads": "//ul[contains(@class, 'anthology-list-play')]",
+    "chapterResult": ".//a[contains(@href, '/bangumi/')]",
+    "referer": ""
+}
